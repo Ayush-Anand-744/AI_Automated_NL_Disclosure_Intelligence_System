@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NL Disclosure Intelligence // HUD v3.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <!-- Futuristic grid and scanning overlays -->
+  <div class="cyber-grid"></div>
+  <div class="scanlines"></div>
+  <div class="hologram-glow"></div>
+
+  <header class="hero">
+    <div class="hero-left">
+      <p class="eyebrow"><span class="pulse-dot"></span> NL DISCLOSURE INTELLIGENCE // SYSTEM ACTIVE</p>
+      <h1>End-to-end NL Consolidation</h1>
+      <p class="subhead">Select fiscal year, quarter, and NL scope to generate consolidated Excel workbooks across all companies.</p>
+    </div>
+    <div class="hero-badge">HUD SECURE</div>
+  </header>
+
+  <main class="grid">
+    <!-- Card 1: Configuration controls -->
+    <section class="card">
+      <div class="card-glow"></div>
+      <div class="card-corner top-left"></div>
+      <div class="card-corner top-right"></div>
+      <div class="card-corner bottom-left"></div>
+      <div class="card-corner bottom-right"></div>
+      
+      <h2><span class="hud-num">01</span> PARAMETERS</h2>
+      
+      <label class="hud-label">Fiscal Year</label>
+      <div class="radio-row" id="fy-options" data-default="{{ fiscal_years[0] if fiscal_years else '' }}">
+        {% for fy in fiscal_years %}
+          <label class="radio-pill">
+            <input type="radio" name="fiscal_year" value="{{ fy }}" {% if loop.first %}checked{% endif %} />
+            <span>{{ fy }}</span>
+          </label>
+        {% endfor %}
+      </div>
+
+      <label class="hud-label">Quarters</label>
+      <div class="checkbox-row" id="quarter-options">
+        {% for q in quarters %}
+          <label class="checkbox-pill">
+            <input type="checkbox" name="quarter" value="{{ q }}" {% if loop.first %}checked{% endif %} />
+            <span>{{ q }}</span>
+          </label>
+        {% endfor %}
+      </div>
+
+      <label class="hud-label">Scope</label>
+      <div class="radio-row">
+        <label class="radio-pill">
+          <input type="radio" name="scope" value="ALL NLs" checked />
+          <span>ALL NLs</span>
+        </label>
+        <label class="radio-pill">
+          <input type="radio" name="scope" value="Specific NL" />
+          <span>Specific NL</span>
+        </label>
+      </div>
+
+      <div class="select-block" id="nl-select-block">
+        <label class="hud-label" for="nl-select">Choose Target NL</label>
+        <div class="custom-select-wrapper">
+          <select id="nl-select">
+            {% for nl in all_nls %}
+              <option value="{{ nl }}">
+                {{ nl }} {% if supported_labels.get(nl) %}(ready){% else %}(coming soon){% endif %}
+              </option>
+            {% endfor %}
+          </select>
+        </div>
+        <small class="hud-small">Only ready NLs will run today.</small>
+      </div>
+    </section>
+
+    <!-- Card 2: Run details -->
+    <section class="card">
+      <div class="card-glow"></div>
+      <div class="card-corner top-left"></div>
+      <div class="card-corner top-right"></div>
+      <div class="card-corner bottom-left"></div>
+      <div class="card-corner bottom-right"></div>
+
+      <h2><span class="hud-num">02</span> DATA SETTINGS</h2>
+      
+      <label class="hud-label" for="base-path">Base data path (downloaders-main/outputs)</label>
+      <input id="base-path" type="text" value="{{ default_base_path }}" class="cyber-input" />
+
+      <label class="hud-label" for="output-path">Output path</label>
+      <input id="output-path" type="text" value="{{ default_output_path }}" class="cyber-input" />
+
+      <div class="run-box">
+        <h3>CONSOLIDATION ENGINE</h3>
+        <p class="muted">Generate consolidated Excel for the selected parameters.</p>
+        <button id="run-btn" class="cyber-btn primary-glow">
+          <span class="btn-text">Execute Consolidation</span>
+          <span class="btn-glitch"></span>
+        </button>
+      </div>
+
+      <div class="status-terminal" id="status-area">SYSTEM IDLE</div>
+    </section>
+
+    <!-- Card 3: Backup Downloader -->
+    <section class="card">
+      <div class="card-glow"></div>
+      <div class="card-corner top-left"></div>
+      <div class="card-corner top-right"></div>
+      <div class="card-corner bottom-left"></div>
+      <div class="card-corner bottom-right"></div>
+
+      <h2><span class="hud-num">03</span> BACKUP NODE</h2>
+      <p class="muted">Fallback extractors when standard downloads are missing PDFs.</p>
+      
+      <label class="hud-label" for="extractor-select">Extractor</label>
+      <div class="custom-select-wrapper">
+        <select id="extractor-select">
+          {% for extractor in extractors %}
+            <option value="{{ extractor }}">{{ extractor }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <label class="hud-label" for="backup-year">Fiscal Year</label>
+      <div class="custom-select-wrapper">
+        <select id="backup-year">
+          {% for fy in fiscal_years %}
+            <option value="{{ fy }}">{{ fy }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <label class="hud-label">Quarters</label>
+      <div class="checkbox-row" id="backup-quarter-options">
+        {% for q in quarters %}
+        <label class="checkbox-pill">
+          <input type="checkbox" name="backup_quarter" value="{{ q }}" checked />
+          <span>{{ q }}</span>
+        </label>
+        {% endfor %}
+      </div>
+
+      <label class="hud-label" for="backup-output">Download folder</label>
+      <input id="backup-output" type="text" value="{{ default_output_path }}/_backup_downloads" class="cyber-input" />
+
+      <button class="cyber-btn secondary-glow" id="backup-btn">
+        <span class="btn-text">Initialize Backup Fetch</span>
+        <span class="btn-glitch"></span>
+      </button>
+      <div class="status-terminal" id="backup-status">READY FOR UPLINK</div>
+    </section>
+
+    <!-- Card 4: Recent Jobs -->
+    <section class="card wide">
+      <div class="card-glow"></div>
+      <div class="card-corner top-left"></div>
+      <div class="card-corner top-right"></div>
+      <div class="card-corner bottom-left"></div>
+      <div class="card-corner bottom-right"></div>
+
+      <h2><span class="hud-num">04</span> SYSTEM TELEMETRY / RECENT RUNS</h2>
+      <div id="jobs-list" class="jobs"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
+

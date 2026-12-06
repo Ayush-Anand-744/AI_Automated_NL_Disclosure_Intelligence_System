@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nl-disclosure-web
+    env: python
+    buildCommand: pip install -r nl_disclosure_web/requirements.txt
+    startCommand: gunicorn nl_disclosure_web.app:app
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
