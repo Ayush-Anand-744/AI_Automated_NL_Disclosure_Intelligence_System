@@ -1,0 +1,14 @@
+{
+  "advances": {
+    "aicof": "total_minus_without",
+    "navi": "total_minus_without",
+    "shriram": "unknown"
+  },
+  "other_assets": {
+    "aicof": "unknown",
+    "navi": "unknown",
+    "shriram": "unknown"
+  },
+  "skipped": [],
+  "errors": {}
+}

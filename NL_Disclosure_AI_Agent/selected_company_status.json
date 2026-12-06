@@ -1,0 +1,144 @@
+[
+  {
+    "file": "NL_12_2025-2026_Q3_ADITYA_BIRLA.pdf",
+    "key": "aditya",
+    "rows": 6,
+    "lt_nonblank": 66,
+    "st_nonblank": 73,
+    "agg_nonblank": 36,
+    "aditya_lt20": 7010.0,
+    "aditya_lt24": 19591.0,
+    "aditya_st23": null
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_CARE_HEALTH.pdf",
+    "key": "care",
+    "rows": 6,
+    "lt_nonblank": 37,
+    "st_nonblank": 28,
+    "agg_nonblank": 36
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_ECGC.pdf",
+    "key": "ecgc",
+    "rows": 6,
+    "lt_nonblank": 48,
+    "st_nonblank": 49,
+    "agg_nonblank": 0
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_NAVI.pdf",
+    "key": "navi",
+    "rows": 6,
+    "lt_nonblank": 27,
+    "st_nonblank": 16,
+    "agg_nonblank": 12
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_NEWINDIA.pdf",
+    "key": "newindia",
+    "rows": 6,
+    "lt_nonblank": 96,
+    "st_nonblank": 90,
+    "agg_nonblank": 30
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_NIC.pdf",
+    "key": "nic",
+    "rows": 6,
+    "lt_nonblank": 46,
+    "st_nonblank": 32,
+    "agg_nonblank": 28
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_SBI.pdf",
+    "key": "sbi",
+    "rows": 6,
+    "lt_nonblank": 48,
+    "st_nonblank": 37,
+    "agg_nonblank": 12
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_SHRIRAM.pdf",
+    "key": "shriram",
+    "rows": 6,
+    "lt_nonblank": 50,
+    "st_nonblank": 28,
+    "agg_nonblank": 34
+  },
+  {
+    "file": "NL_12_2025-2026_Q3_UNITED_INDIA.pdf",
+    "key": "unitedindia",
+    "rows": 6,
+    "lt_nonblank": 82,
+    "st_nonblank": 90,
+    "agg_nonblank": 30
+  },
+  {
+    "file": "NL_12_2025_26_Q3_BajajGeneral.pdf",
+    "key": "bajaj",
+    "rows": 6,
+    "lt_nonblank": 82,
+    "st_nonblank": 54,
+    "agg_nonblank": 36
+  },
+  {
+    "file": "NL_12_2025_26_Q3_GODIGIT.pdf",
+    "key": "digit",
+    "rows": 6,
+    "lt_nonblank": 60,
+    "st_nonblank": 29,
+    "agg_nonblank": 36
+  },
+  {
+    "file": "NL_12_2025_26_Q3_KSHEMA.pdf",
+    "key": "kshema",
+    "rows": 6,
+    "lt_nonblank": 40,
+    "st_nonblank": 33,
+    "agg_nonblank": 27
+  },
+  {
+    "file": "NL_12_2025_26_Q3_ORIENTAL.pdf",
+    "key": "oriental",
+    "rows": 6,
+    "lt_nonblank": 102,
+    "st_nonblank": 90,
+    "agg_nonblank": 36
+  },
+  {
+    "file": "NL_12_2025_26_Q3_ROYAL_SUNDARAM.pdf",
+    "key": "royal",
+    "rows": 6,
+    "lt_nonblank": 36,
+    "st_nonblank": 54,
+    "agg_nonblank": 36
+  },
+  {
+    "file": "NL_12_2025_26_Q3_UNIVERSAL_SOMPO.pdf",
+    "key": "universal",
+    "rows": 6,
+    "lt_nonblank": 54,
+    "st_nonblank": 69,
+    "agg_nonblank": 36
+  },
+  {
+    "file": "NL_12_2025_26_Q3_ZUNO.pdf",
+    "key": "zuno",
+    "rows": 9,
+    "lt_nonblank": 70,
+    "st_nonblank": 79,
+    "agg_nonblank": 39,
+    "zuno_quarter_info": [
+      "As at 31 December 2025",
+      "As at 31 March 2025",
+      "As at 31 December 2024",
+      "As at 31 December 2025",
+      "As at 31 March 2025",
+      "As at 31 December 2024",
+      "As at 31 December 2025",
+      "As at 31 March 2025",
+      "As at 31 December 2024"
+    ]
+  }
+]

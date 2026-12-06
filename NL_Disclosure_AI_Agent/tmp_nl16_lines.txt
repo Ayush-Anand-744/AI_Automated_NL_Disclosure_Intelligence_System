@@ -1,0 +1,26 @@
+=== NL_16_2025-2026_Q3_AICOF.pdf ===
+p1: FORM NL-16-ADVANCES AND OTHER ASSETS SCHEDULE
+p1: ADVANCES AND OTHER ASSETS AS AT 31st DECEMBER 2025
+p1: 4 Advances to Directors/Officers 9 4 7 9
+p1: 6 Others - -
+p1: (ii) Sundry Advances 1,036 9 53
+p1: TOTAL (A) 23,290 18,976
+p1: 8 Others
+p1: TOTAL (B) 5,82,390 7,63,080
+p1: TOTAL (A+B) 6,05,680 7,82,056
+
+=== NL_16_2025-2026_Q3_NAVI.pdf ===
+p1: FORM NL-16-ADVANCES AND OTHER ASSETS SCHEDULE
+p1: 4 Advances to Directors/Officers - -
+p1: 6 Others - -
+p1: - Advances to Employees 1 0
+p1: TOTAL (A) 180 1,186
+p1: 8 Others
+p1: TOTAL (B) 8,249 2,525
+p1: TOTAL (A+B) 8,429 3,712
+
+=== NL_16_2025-2026_Q3_SHRIRAM.pdf ===
+p1: FORM NL-16-ADVANCES AND OTHER ASSETS SCHEDULE
+p1: 4 Advances to Directors/Officers
+p1: 6 Others (to be specified)
+p1: 8 Others (to be specified)

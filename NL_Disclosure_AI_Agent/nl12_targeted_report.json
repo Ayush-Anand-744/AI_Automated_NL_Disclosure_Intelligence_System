@@ -1,0 +1,203 @@
+{
+  "total": 32,
+  "failed": [
+    {
+      "file": "NL_12_2025-2026_Q3_ADITYA_BIRLA.pdf",
+      "key": "aditya",
+      "issues": [
+        "BO_st23_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_SHRIRAM.pdf",
+      "key": "shriram",
+      "issues": [
+        "shriram_Z_lt14_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025_26_Q3_BajajGeneral.pdf",
+      "key": "bajaj",
+      "issues": [
+        "bgil_AB_lt16_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025_26_Q3_UNIVERSAL_SOMPO.pdf",
+      "key": "universal",
+      "issues": [
+        "universal_AO_lt29_blank"
+      ]
+    }
+  ],
+  "all": [
+    {
+      "file": "NL_12_2025-2026_Q3_ACKO.pdf",
+      "key": "acko",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_ADITYA_BIRLA.pdf",
+      "key": "aditya",
+      "issues": [
+        "BO_st23_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_AICOF.pdf",
+      "key": "aic",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_CARE_HEALTH.pdf",
+      "key": "care",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_CHOLA.pdf",
+      "key": "chola",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_ECGC.pdf",
+      "key": "ecgc",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_GENERALI_CENTRAL.pdf",
+      "key": "generali",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_ICICI_LOMBARD.pdf",
+      "key": "icici",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_IFFCO_Tokio.pdf",
+      "key": "iffco",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_INDUSIND.pdf",
+      "key": "indusind",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_LIBERTY.pdf",
+      "key": "liberty",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_MAGMA.pdf",
+      "key": "magma",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_MANIPAL_CIGNA.pdf",
+      "key": "manipal",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_NAVI.pdf",
+      "key": "navi",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_NEWINDIA.pdf",
+      "key": "newindia",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_NIC.pdf",
+      "key": "nic",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_NIVABUPA.pdf",
+      "key": "nivabupa",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_SBI.pdf",
+      "key": "sbi",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_SHRIRAM.pdf",
+      "key": "shriram",
+      "issues": [
+        "shriram_Z_lt14_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_Star_Health.pdf",
+      "key": "star",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025-2026_Q3_UNITED_INDIA.pdf",
+      "key": "unitedindia",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_BajajGeneral.pdf",
+      "key": "bajaj",
+      "issues": [
+        "bgil_AB_lt16_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025_26_Q3_GODIGIT.pdf",
+      "key": "digit",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_HDFC_ERGO.pdf",
+      "key": "hdfc",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_KOTAK.pdf",
+      "key": "kotak",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_KSHEMA.pdf",
+      "key": "kshema",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_ORIENTAL.pdf",
+      "key": "oriental",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_RAHEJA_QBE.pdf",
+      "key": "raheja",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_ROYAL_SUNDARAM.pdf",
+      "key": "royal",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_TATAAIG.pdf",
+      "key": "tata",
+      "issues": []
+    },
+    {
+      "file": "NL_12_2025_26_Q3_UNIVERSAL_SOMPO.pdf",
+      "key": "universal",
+      "issues": [
+        "universal_AO_lt29_blank"
+      ]
+    },
+    {
+      "file": "NL_12_2025_26_Q3_ZUNO.pdf",
+      "key": "zuno",
+      "issues": []
+    }
+  ]
+}
