@@ -1,0 +1,80 @@
+# ============================================================
+#  NL-12 Extraction Pipeline Configuration
+#  Edit this file before running: python3 pipeline.py
+#                              or: streamlit run nl12_formatter.py
+# ============================================================
+
+# Full path to the folder containing FY* subfolders
+base_path: "C:\\Users\\ayush\\Downloads\\AI_Automated_NL_Disclosure_Intelligence_System\\downloaders-main\\outputs"
+
+# Fiscal years to process — list one or more
+fiscal_years:
+  # - FY2025
+  - FY26
+
+quarters:
+  - Q1
+  - Q2
+  - Q3
+
+# Full path to the master Excel output file
+master_sheet_path: "C:\\Users\\ayush\\Downloads\\AI_Automated_NL_Disclosure_Intelligence_System\\downloaders-main\\outputs\\NL12_Master.xlsx"
+
+# Full path to the processed log file (.json)
+# Do NOT delete this file between runs — it enables incremental extraction.
+processed_log_path: "C:\\Users\\ayush\\Downloads\\AI_Automated_NL_Disclosure_Intelligence_System\\downloaders-main\\outputs\\.nl12_processed_log.json"
+
+# Full path to the manifest CSV file (auto-generated during scan phase)
+manifest_csv_path: "C:\\Users\\ayush\\Downloads\\AI_Automated_NL_Disclosure_Intelligence_System\\downloaders-main\\outputs\\NL12_manifest.csv"
+
+# Full path to the organised PDF output root (optional, used by organise command)
+organised_output_root: "C:\\Users\\ayush\\Downloads\\AI_Automated_NL_Disclosure_Intelligence_System\\downloaders-main\\outputs\\organised"
+
+# How to handle consolidated PDFs
+# 'dynamic' = scan using keyword detection to find the NL-12 section
+# 'skip'    = ignore all consolidated PDFs entirely
+consolidated_mode: dynamic
+
+# ============================================================
+#  YEAR SELECTION
+# ============================================================
+# 'both'    = current year + previous year columns
+# 'current' = current year only
+year_selection: both
+
+# ============================================================
+#  KEYWORD DETECTION  (used in dynamic mode)
+# ============================================================
+
+nl12_keywords:
+  - "NL-12"
+  - "NL12"
+  - "INVESTMENT SCHEDULE"
+  - "LONG TERM INVESTMENTS"
+  - "SHORT TERM INVESTMENTS"
+  - "SHAREHOLDERS"
+  - "POLICYHOLDERS"
+  - "GOVERNMENT SECURITIES"
+  - "OTHER APPROVED SECURITIES"
+
+# Minimum number of keywords that must match on a page for it to be
+# considered the start of the NL-12 section.
+nl12_keyword_min_matches: 4
+
+# ============================================================
+#  PER-COMPANY PAGE OVERRIDES  (optional)
+# ============================================================
+#
+# Use when dynamic detection fails for a specific company.
+# Pages are 1-indexed, both start and end are inclusive.
+#
+# Example:
+#   nl12_page_overrides:
+#     newindia:
+#       start: 7
+#       end: 7
+#
+nl12_page_overrides:
+  # newindia:
+  #   start: 7
+  #   end: 7
