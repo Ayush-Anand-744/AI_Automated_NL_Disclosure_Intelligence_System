@@ -1,0 +1,66 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+node_modules/
+.next/
+.nuxt/
+
+# Build directories
+dist/
+build/
+*.egg-info/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated outputs
+outputs/
+logs/
+*.log
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.bundle
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage reports
+coverage/
+.coverage
+htmlcov/
